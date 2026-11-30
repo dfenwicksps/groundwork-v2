@@ -239,6 +239,9 @@ const PLAYER_CSS = `
 .film-scene, .film-caption { animation: film-in 0.6s ease both; }
 @keyframes film-in { from { opacity: 0; } to { opacity: 1; } }
 .film-paused, .film-paused * { animation-play-state: paused !important; }
+/* The scene's own fade-in still runs while paused, or stepping to another
+   scene with Prev/Next (or after the film ends) leaves a blank stage. */
+.film-paused .film-scene { animation-play-state: running !important; }
 @media (prefers-reduced-motion: reduce) {
   .film-scene *, .film-scene, .film-caption {
     animation-duration: 0.01s !important;

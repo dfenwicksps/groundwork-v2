@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import AppShell from "@/components/layout/AppShell";
+import MissionArt from "@/components/MissionArt";
 import type { Spine } from "@/lib/spine";
 import type { Strand } from "@/lib/program";
 
@@ -60,9 +61,10 @@ export default function MissionsClient({
             The deep dives.
           </h1>
           <p className="text-sm text-ink-muted leading-relaxed">
-            One big question each — identity, purpose, connection, meaning. Five
-            steps per mission: four reflections and one challenge you carry
-            through the week. Nothing expires, and nothing nags you.
+            One big question each — identity, purpose, connection, meaning. Six or
+            seven steps per mission: a few reflections, a milestone, one
+            challenge you carry through the week, and a conversation with
+            someone you trust. Nothing expires, and nothing nags you.
           </p>
           {/* Which track comes first, in one sentence. */}
           <p className="text-sm text-ink leading-relaxed mt-4">{spine.orderLine}</p>
@@ -101,6 +103,12 @@ export default function MissionsClient({
               className="block rounded-2xl p-5 lg:p-8 text-white lg:flex lg:items-center lg:justify-between lg:gap-10 group"
               style={{ background: next.colour }}
             >
+              <div className="min-w-0 lg:flex lg:items-center lg:gap-8">
+              <MissionArt
+                mission={next.id}
+                bg={next.colour}
+                className="max-w-[220px] lg:w-[220px] lg:flex-shrink-0 mb-3 lg:mb-0"
+              />
               <div className="min-w-0">
               <div className="text-xs font-bold uppercase tracking-widest opacity-80 mb-1">
                 {next.subtitle}
@@ -118,6 +126,7 @@ export default function MissionsClient({
               <p className="text-sm leading-relaxed opacity-90">
                 Step {Math.min(next.done + 1, next.total)} of {next.total}
               </p>
+              </div>
               </div>
               {/* A phone taps the card; a wide card wants somewhere to aim. */}
               <span className="hidden lg:inline-flex flex-shrink-0 items-center gap-2 bg-white/20 group-hover:bg-white/30 transition-colors px-5 py-2.5 rounded-lg text-sm font-medium">

@@ -5,6 +5,8 @@ export const STORY_FILM_TITLES = [
   "The Version of Me at School",
   "The Friend Who Stayed",
   "Different Enough",
+  "The Thing She Couldn't Ignore",
+  "Enough",
 ] as const;
 
 export function storyHasFilm(title: string): boolean {
