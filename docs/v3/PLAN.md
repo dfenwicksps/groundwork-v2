@@ -67,7 +67,7 @@ Only you can do these. I never create the projects or hold their keys.
 
 | # | Item | Owner | Notes |
 | --- | --- | --- | --- |
-| 4.1 | v3 Supabase project and v3 Vercel project, following `deploy.md` | David | I don't know whether this is done. Tell me and I'll update this file. |
+| 4.1 | v3 Supabase project and v3 Vercel project, following `deploy.md` | David | A Vercel project named `groundwork-v3` exists: it built a preview for pull request 77 on 1 Dec. Whether the v3 Supabase project exists, and whether the two are connected, isn't confirmed. |
 | 4.2 | Azure app registration for Microsoft sign-in | David | Keep the secret in Supabase only. |
 | 4.3 | Google sign-in: add the v3 callback address to the existing Google client | David | |
 | 4.4 | Make yourself platform admin, add the school, create a test class | David | `deploy.md`, parts 4 and 5. |
