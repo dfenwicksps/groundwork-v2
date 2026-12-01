@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import MissionArt from "@/components/MissionArt";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase";
@@ -90,6 +91,12 @@ export default function MissionDetailClient({
             </svg>
             Back
           </Link>
+
+          <MissionArt
+            mission={mission.id}
+            bg={mission.colour}
+            className="max-w-[280px] lg:max-w-[340px] -mt-2 mb-4"
+          />
 
           <div className="flex items-center gap-2 mb-2">
             <div className="text-xs font-semibold opacity-60 uppercase tracking-wider">
