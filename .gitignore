@@ -4,3 +4,4 @@ node_modules/
 *.tsbuildinfo
 .claude/settings.local.json
 .test-accounts.local.json
+audit-output/
